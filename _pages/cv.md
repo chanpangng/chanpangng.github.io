@@ -58,6 +58,7 @@ Teaching
 
 Additional Activities:
 ======
+* In-situ Collaborative Experiment for the Collection of Hail In the Plains (ICECHIP)
 * Volunteer in Conference Organization
   * The Fourth National Mesoscale Meteorology Forum (Hangzhou, China, 2022)
   * 90th Anniversary of Atmospheric Sciences at Peking University & The Third Workshop of Severe Weather International Consortium (Beijing, China, 2019)
